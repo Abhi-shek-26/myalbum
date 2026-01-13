@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562056409399",
+    "project_id": "myalbum-aebfb",
+    "storage_bucket": "myalbum-aebfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562056409399:android:31d4cfa1623e8fa42b6ab2",
+        "android_client_info": {
+          "package_name": "com.example.myalbum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDviAVhx8yc0ERCtmjAp8-7PGYvHwdxaLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
